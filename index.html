@@ -86,7 +86,7 @@ article{padding:22px 0 4px}article:has(#visit:not([hidden])) h1{font-size:7vw}
 #stage.epic img{max-height:94%;width:94%;box-shadow:none}
 #stage.epic .marks{display:none}
 #lab{box-sizing:border-box;min-width:0;margin:32px 0 32px 7%;background:#20252b;color:#eef3f9;border-radius:14px;overflow:hidden;font-size:15px}
-#panel,#source{padding:clamp(16px,2.1vw,32px)}
+#panel{padding:clamp(16px,2.1vw,32px)}
 .labtitle,.group,.modes{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .labtitle{font-size:21px;font-weight:bold;margin-bottom:24px}
 .labtitle small,#all{color:#80dafe;font-size:14px}
@@ -96,13 +96,12 @@ article{padding:22px 0 4px}article:has(#visit:not([hidden])) h1{font-size:7vw}
 .modes{justify-content:flex-start;gap:0;flex-wrap:wrap}.modes button{padding:11px 10px;font-size:14px;border-bottom:2px solid #9998}
 .modes button[aria-pressed=true]{border-color:#eb5318;color:#bb410a;font-weight:bold}
 #note{font-size:14px;color:#585858;line-height:1.6;margin-top:12px}
-#source button[aria-pressed=true]{color:#8ce5ff;border-color:#8ce5ff}pre{height:310px;overflow:auto;font:14px/1.65 monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#bceaff}
 @media(max-width:760px){#lab{margin:15px 0 24px}#panel{font-size:14px}#stage.epic{height:86vw}.modes button{padding:10px 8px}#note{font-size:13px}}
 }
 @media print{#ep,#lab{display:none}}
 #posview{margin:0 0 18px}#posview button{font-size:16px;padding:10px 16px}#stage.web.raw img{padding:0}#stage.web.raw{cursor:zoom-in}
 @media print{#posview{display:none}}
-</style><style id="gridStyle">.branches {
+</style><style>.branches {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
@@ -114,7 +113,7 @@ article{padding:22px 0 4px}article:has(#visit:not([hidden])) h1{font-size:7vw}
   cursor: pointer;
 }</style>
 <header id="top"><a href="#top"><svg viewBox="0 0 46 32"><path d="M1 18 32 1V9L1 26ZM14 22 45 5V13L14 30ZM28 24 45 15V23L28 32Z"/></svg><span>林信甫 Bartley_Lin</span></a><nav><a href="#works">作品展示</a><a href="#about">關於我</a></nav></header>
-<div id="works"><h2>作品展示</h2><div class="arrows"><button aria-label="上一件作品"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3M11 4L3 12 11 20"/></svg></button><button aria-label="下一件作品"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12 13 20"/></svg></button></div></div><div class="rail"><button class="item"><img alt=""><span>設備機架與管線配置<small>01</small></span></button><button class="item"><img alt=""><span>圓筒鏤空格柵<small>02</small></span></button><button class="item"><img alt=""><span>好點 POS<small>03</small></span></button><button class="item"><img alt=""><span>World Gym<small>04</small></span></button><button class="item"><img alt=""><span>epype 業務系統<small>05</small></span></button></div><main><article><div aria-live="polite"><h1></h1><div class="count"><b></b> &nbsp;/&nbsp; 05</div><p></p></div><div class="tabs"><button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1 22 6.7V17.5L12 23 2 17.5V6.7Z M2 6.7 12 12 22 6.7 M12 12V23"/></svg>渲染圖</button><button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2H22V22H2Z M12 2V22 M2 12H22"/></svg>Rhino 視圖</button></div><div class="modes" id="posview" hidden><button>官網預覽</button><button>前端開發</button></div><a id="visit" class="project-link" target="_blank" rel="noopener noreferrer" hidden></a><div id="ep" hidden><div class="modes"><button>後台截圖</button><button>互動示範</button><button>切版程式碼</button></div><div id="note"></div></div></article><button id="stage" aria-label="放大作品圖片"><img><span class="marks"><span id="fig"></span><span>RHINO</span><span></span><span></span></span><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H21V10M21 3L14 10M3 14V21H10M3 21L10 14"/></svg></span></button><div id="lab" hidden>
+<div id="works"><h2>作品展示</h2><div class="arrows"><button aria-label="上一件作品"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3M11 4L3 12 11 20"/></svg></button><button aria-label="下一件作品"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12 13 20"/></svg></button></div></div><div class="rail"><button class="item"><img alt=""><span>設備機架與管線配置<small>01</small></span></button><button class="item"><img alt=""><span>圓筒鏤空格柵<small>02</small></span></button><button class="item"><img alt=""><span>好點 POS<small>03</small></span></button><button class="item"><img alt=""><span>World Gym<small>04</small></span></button><button class="item"><img alt=""><span>epype 業務系統<small>05</small></span></button></div><main><article><div aria-live="polite"><h1></h1><div class="count"><b></b> &nbsp;/&nbsp; 05</div><p></p></div><div class="tabs"><button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1 22 6.7V17.5L12 23 2 17.5V6.7Z M2 6.7 12 12 22 6.7 M12 12V23"/></svg>渲染圖</button><button><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2H22V22H2Z M12 2V22 M2 12H22"/></svg>Rhino 視圖</button></div><div class="modes" id="posview" hidden><button>官網預覽</button><button>前端開發</button></div><a id="visit" class="project-link" target="_blank" rel="noopener noreferrer" hidden></a><div id="ep" hidden><div class="modes"><button>後台截圖</button><button>互動示範</button></div><div id="note"></div></div></article><button id="stage" aria-label="放大作品圖片"><img><span class="marks"><span id="fig"></span><span>RHINO</span><span></span><span></span></span><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H21V10M21 3L14 10M3 14V21H10M3 21L10 14"/></svg></span></button><div id="lab" hidden>
 <div id="panel">
 <div class="labtitle">部署範圍預覽 <small>模擬資料</small></div>
 <label>使用者類型<select id="audience"><option>業務人員</option><option>分店主管</option></select></label>
@@ -128,7 +127,7 @@ article{padding:22px 0 4px}article:has(#visit:not([hidden])) h1{font-size:7vw}
 </div>
 <output id="summary" aria-live="polite"></output>
 </div>
-<div id="source" hidden><div class="modes"><button>HTML</button><button>CSS</button><button>JavaScript</button></div><pre tabindex="0"><code></code></pre></div></div></main>
+</div></main>
 
 <section id="about"><h2>關於我</h2><div><p>我於 2020 年畢業於亞洲大學商品設計系，在校期間也修習了室內設計課程。我能使用 AutoCAD 繪製二維圖面，也能運用 Rhino 和 SOLIDWORKS 建立三維模型。</p><p>為設備機架建模時，我先從俯視圖確認管線走向，再對照正視圖與側視圖，檢查管線轉折處的高度，以及管線與泵浦、機架之間的相對位置。</p><p>我希望將空間判讀能力與過去擔任專案經理的經驗，運用在空調設備與水路配置工作中。我會透過圖面與團隊確認設備位置、討論管線路徑，並在實務中學習如何因應不同的施工與維修需求。</p>
 <h3>World Gym　數位行銷專員</h3><p>2024 – 2026<br>在 World Gym，我除了執行數位行銷工作，也延續過去擔任專案經理的經驗，負責推動兩項數位專案。</p><p><strong>台灣與泰國官網建置</strong><br>我負責兩地的官網建置。這段經驗讓我學會從不同市場的角度思考，哪些品牌資訊需要一致呈現，哪些內容則應配合當地訪客的需求調整。</p><p><strong>epype 業務系統規劃與導入</strong><br>我參與 epype 的規劃與導入，負責部分 HTML／CSS 切版、前端互動與 API 串接，並協助梳理涵蓋 100 多間分店、3,000 多名使用者的管理需求。每位業務人員都有專屬頁面（Landing Page），規劃時需釐清個人頁面如何管理、人員如何歸屬分店，以及業務主管能查看哪些團隊資料、如何追蹤業績。</p><p>在消費者端，我參與規劃從初次接觸 World Gym、瀏覽個人頁面到填單諮詢的流程（User Flow）。表單送出後，諮詢資料會匯入客戶關係管理系統（CRM），供業務跟進。系統也支援業績分配。</p><p><strong>數位行銷與數據分析</strong><br>我負責廣告投放與成效分析，追蹤使用者從點擊廣告、瀏覽官網到填單諮詢的互動行為。透過比較各階段的數據，找出訪客較常中斷流程的環節，作為調整廣告投放策略與改善網站操作流程的依據。</p><a class="project-link" href="https://www.worldgym.co.th/en/" target="_blank" rel="noopener noreferrer">World Gym 泰國官網 <span aria-hidden="true">↗</span></a>
@@ -144,11 +143,11 @@ q('#posview').querySelectorAll('button').forEach((el,j)=>el.setAttribute('aria-p
 q('.tabs').hidden=web;q('#ep').hidden=i!==4;stage.classList.toggle('epic',i===4);setMode(0);let link=q('#visit');link.hidden=!web||i===4;link.href=d[4]||'#';link.textContent=web?'前往 '+d[5]+' ↗':'';q('.marks span:nth-child(2)').textContent=dev?'FRONT-END':d[6]||'RHINO';stage.classList.toggle('web',web);q('h1').innerHTML=d[0];q('b').textContent='0'+(i+1);q('article p').textContent=dev?'我參與 POS 收銀介面的 HTML 切版，使用 Bootstrap 網格與 Flexbox 排列頂部功能列，將「點餐」與「查詢訂單」並列，方便店員在接單與查單之間切換。點圖可放大查看 VS Code 中的頁面結構。':d[1];stage.classList.toggle('raw',!!v);q('#stage img').src=d[2+v];q('#stage img').alt=dev?'好點 POS 前端開發：VS Code 中的 HTML 與 Bootstrap 導覽列切版':web?d[5]+(i===4?'截圖':'首頁預覽'):q('h1').textContent+tabs[v].textContent;[items,tabs].forEach((a,k)=>a.forEach((e,j)=>e.setAttribute('aria-pressed',j===(k?v:i))))}
 items.forEach((e,i)=>{e.onclick=()=>{show(i,0);history.replaceState(null,"",["#works","#grille","#pos","#worldgym","#epype"][i])};e.firstChild.src=data[i][2];let f=document.createElement('figure');f.innerHTML='<h2>'+data[i][0].replace('<br>','')+'</h2><p>'+data[i][1]+'</p><img>'+(i<3?'<img>':'');f.querySelectorAll('img').forEach((el,j)=>el.src=data[i][2+j]);q('#paper').append(f)});
 document.querySelectorAll('#posview button').forEach((el,v)=>el.onclick=()=>{show(2,v);history.replaceState(null,'',v?'#pos-code':'#pos')});
-tabs.forEach((e,v)=>e.onclick=()=>show(current,v));const modes=[...document.querySelectorAll('#ep button')],langs=[...document.querySelectorAll('#source button')];
+tabs.forEach((e,v)=>e.onclick=()=>show(current,v));const modes=[...document.querySelectorAll('#ep button')];
 function setMode(n){
- stage.hidden=n!==0;q('#lab').hidden=n===0;q('#panel').hidden=n!==1;q('#source').hidden=n!==2;
+ stage.hidden=n!==0;q('#lab').hidden=n===0;q('#panel').hidden=n!==1;
  modes.forEach((el,i)=>el.setAttribute('aria-pressed',i===n));
- q('#note').textContent=['實際後台畫面，點圖可放大查看部署設定。','依專案流程製作的互動原型，僅預覽，不會實際部署。','此處為作品集互動原型的程式碼，未使用公司原始碼。'][n];
+ q('#note').textContent=['實際後台畫面，點圖可放大查看部署設定。','依專案流程製作的互動原型，僅預覽，不會實際部署。'][n];
 }
 const stores=[...document.querySelectorAll('.branches input')];
 function previewScope() {
@@ -164,9 +163,7 @@ function previewScope() {
 q('#panel').onchange=previewScope;
 q('#all').onclick=()=>{const on=stores.some(el=>!el.checked);stores.forEach(el=>el.checked=on);previewScope()};
 previewScope();
-const snippets=[q('.branches').outerHTML,q('#gridStyle').textContent,"const stores = [...document.querySelectorAll('.branches input')];\n"+previewScope.toString()+"\ndocument.querySelector('#panel').onchange = previewScope;"];
-langs.forEach((e,i)=>e.onclick=()=>{q('code').textContent=snippets[i];q('pre').scrollTop=0;langs.forEach((t,j)=>t.setAttribute('aria-pressed',j===i))});
-langs[0].click();modes.forEach((e,i)=>e.onclick=()=>setMode(i));
+modes.forEach((e,i)=>e.onclick=()=>setMode(i));
 function openEpype(){let ix=['#works','#grille','#pos','#worldgym','#epype'].indexOf(location.hash);if(ix>=0||location.hash==='#pos-code'){show(ix<0?2:ix,ix<0?1:0);q('#works').scrollIntoView()}}
 show(0,0);window.addEventListener('load',openEpype);window.addEventListener('hashchange',openEpype);
 stage.onclick=()=>{box.className='';let m=q('dialog img');m.src=q('#stage img').src;m.alt=q('#stage img').alt;box.showModal();box.scrollTo(0,0)};
